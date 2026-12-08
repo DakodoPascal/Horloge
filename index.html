@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Horloge</title>
+  <meta name="theme-color" content="#e9edf0">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="clock" id="clock" aria-label="Horloge analogique">
+      <div class="bezel">
+        <div class="face" id="face">
+          <div class="ticks" id="ticks"></div>
+          <div class="numbers" id="numbers"></div>
+          <div class="hand hour" id="hour"></div>
+          <div class="hand minute" id="minute"></div>
+          <div class="hand second" id="second"><i></i></div>
+          <div class="pivot"></div>
+        </div>
+      </div>
+    </div>
+    <p class="date" id="date"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
